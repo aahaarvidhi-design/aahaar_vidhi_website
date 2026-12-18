@@ -1,0 +1,126 @@
+
+.register-page {
+  min-height: 100%;
+  padding: 140px 20px 60px;
+  background: hsl(var(--background));
+}
+
+.register-intro {
+  max-width: 550px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.register-intro h1 {
+  color: hsl(var(--primary));
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.register-intro p {
+  margin-top: 12px;
+  color: hsl(var(--muted-foreground));
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.register-card {
+  max-width: 633px;
+  margin: 118px auto 0;
+  padding: 38px 40px 40px;
+  border: 1px solid hsl(var(--border));
+  border-radius: 11px;
+  background: hsl(var(--card));
+  box-shadow: 0 2px 5px rgb(0 0 0 / 4%);
+}
+
+.register-card h2 {
+  color: hsl(var(--primary));
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.register-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+  list-style: none;
+}
+
+.register-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: hsl(var(--foreground));
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.register-benefits svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: hsl(var(--accent));
+}
+
+.register-form-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+  padding: 20px 14px;
+  border: 1px solid hsl(var(--border));
+  border-radius: 11px;
+  background: hsl(var(--secondary) / 0.3);
+}
+
+.register-form-box > p {
+  color: hsl(var(--muted-foreground));
+  font-size: 12px;
+  text-align: center;
+}
+
+.register-form-box > a:first-of-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 11px 25px;
+  border-radius: 9px;
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.register-form-box > a:first-of-type:hover {
+  opacity: 0.9;
+}
+
+.register-url {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: hsl(var(--primary));
+  font-size: 11px;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .register-page {
+    padding: 110px 16px 50px;
+  }
+
+  .register-intro h1 {
+    font-size: 34px;
+  }
+
+  .register-card {
+    margin-top: 65px;
+    padding: 26px 20px;
+  }
+}

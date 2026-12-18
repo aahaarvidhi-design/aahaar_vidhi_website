@@ -1,0 +1,161 @@
+
+.curriculum-page {
+  min-height: 100%;
+  background: hsl(var(--background));
+  padding: 140px 20px 100px;
+}
+
+.curriculum-intro {
+  text-align: center;
+}
+
+.curriculum-eyebrow {
+  color: hsl(var(--accent));
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.curriculum-intro h1 {
+  margin-top: 8px;
+  color: hsl(var(--primary));
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.curriculum-intro > p:last-child {
+  margin-top: 12px;
+  color: hsl(var(--muted-foreground));
+  font-size: 14px;
+}
+
+.curriculum-content {
+  width: 100%;
+  max-width: 738px;
+  margin: 135px auto 0;
+}
+
+.curriculum-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 4px;
+  gap: 2px;
+  background: hsl(var(--secondary) / 0.55);
+  border-radius: 9px;
+}
+
+.curriculum-tabs button {
+  padding: 9px 8px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: hsl(var(--foreground));
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.curriculum-tabs button.active {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+}
+
+.curriculum-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 108px;
+  margin-top: 14px;
+  padding: 24px 26px;
+  border: 1px solid hsl(var(--border));
+  border-radius: 11px;
+  background: hsl(var(--card));
+  box-shadow: 0 1px 3px rgb(0 0 0 / 4%);
+}
+
+.curriculum-day-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 80px;
+  min-height: 50px;
+  padding: 10px;
+  border-radius: 10px;
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.curriculum-day-details h2 {
+  color: hsl(var(--primary));
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.curriculum-day-details p {
+  margin-top: 6px;
+  color: hsl(var(--muted-foreground));
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.curriculum-register {
+  display: flex;
+  justify-content: center;
+  margin-top: 38px;
+}
+
+.curriculum-register a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 11px 26px;
+  border-radius: 9px;
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  font-size: 13px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.curriculum-register a:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+  .curriculum-page {
+    padding: 110px 16px 70px;
+  }
+
+  .curriculum-intro h1 {
+    font-size: 34px;
+  }
+
+  .curriculum-content {
+    margin-top: 75px;
+  }
+
+  .curriculum-tabs button {
+    padding: 10px 2px;
+    font-size: 11px;
+  }
+
+  .curriculum-card {
+    align-items: flex-start;
+    padding: 18px 14px;
+  }
+
+  .curriculum-day-badge {
+    min-width: 65px;
+    font-size: 15px;
+  }
+
+  .curriculum-day-details h2 {
+    font-size: 18px;
+  }
+}

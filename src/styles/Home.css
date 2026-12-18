@@ -1,0 +1,701 @@
+
+/* ========================================
+   Aahaar Vidhi - Homepage Styles
+======================================== */
+
+.home-page {
+  --home-green: #064b2b;
+  --home-green-dark: #033c23;
+  --home-orange: #d95b0b;
+  --home-gold: #e5b32f;
+  --home-ivory: #f8f7f1;
+  --home-cream: #f4f0e3;
+  --home-card: #fffefa;
+  --home-border: #e5e0d2;
+  --home-muted: #647166;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--home-ivory);
+  color: #263b2d;
+}
+
+.home-page * {
+  box-sizing: border-box;
+}
+
+.home-container {
+  width: min(100% - 48px, 1310px);
+  margin-inline: auto;
+}
+
+.home-section {
+  padding: 76px 0;
+}
+
+/* ========================================
+   Hero
+======================================== */
+
+.home-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 565px;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--home-green-dark);
+}
+
+.home-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 49, 27, 0.88) 0%,
+      rgba(22, 47, 27, 0.70) 48%,
+      rgba(58, 38, 15, 0.48) 100%
+    );
+}
+
+.home-hero-content {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.home-hero-inner {
+  max-width: 760px;
+}
+
+.home-hero-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 17px;
+  border: 1px solid rgba(229, 179, 47, 0.25);
+  border-radius: 30px;
+  background: rgba(229, 179, 47, 0.17);
+  color: #f2c64d;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.home-hero h1 {
+  margin: 22px 0 15px;
+  color: #fffefa;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(46px, 5.3vw, 72px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.home-hero h1 span {
+  display: block;
+  color: var(--home-gold);
+}
+
+.home-hero-inner > p {
+  max-width: 650px;
+  margin: 20px 0 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.home-button {
+  display: inline-flex;
+  min-height: 43px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.home-button-primary {
+  background: var(--home-green);
+  color: white;
+}
+
+.home-button-primary:hover {
+  background: #08703c;
+  transform: translateY(-2px);
+}
+
+.home-button-outline {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  color: white;
+}
+
+.home-button-outline:hover {
+  background: rgba(255, 255, 255, 0.13);
+}
+
+/* ========================================
+   Workshop Details
+======================================== */
+
+.home-details {
+  padding: 30px 0;
+  border-bottom: 1px solid var(--home-border);
+  background: #f3f0e5;
+}
+
+.home-details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.home-detail-item {
+  text-align: center;
+}
+
+.home-detail-item svg {
+  width: 25px;
+  height: 25px;
+  margin: 0 auto 9px;
+  color: var(--home-green);
+}
+
+.home-detail-item h3 {
+  margin: 0;
+  color: var(--home-green);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.home-detail-item p {
+  margin: 5px 0 0;
+  color: var(--home-muted);
+  font-size: 13px;
+}
+
+/* ========================================
+   Section Headings
+======================================== */
+
+.home-section-heading {
+  max-width: 720px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.home-section-heading > span {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--home-orange);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.home-section-heading h2 {
+  margin: 0;
+  color: var(--home-green);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(29px, 3vw, 36px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.home-section-heading > p {
+  margin: 14px auto 0;
+  color: #647166;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   Workshop Gallery
+======================================== */
+
+.home-glimpse {
+  background: var(--home-ivory);
+}
+
+.home-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 25px;
+}
+
+.home-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+/* ========================================
+   Program Overview
+======================================== */
+
+.home-overview {
+  background: #f8f7f1;
+}
+
+.home-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.home-feature-card {
+  min-height: 146px;
+  padding: 22px 23px;
+  border: 1px solid var(--home-border);
+  border-radius: 12px;
+  background: var(--home-card);
+  box-shadow: 0 2px 5px rgba(34, 48, 32, 0.035);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.home-feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(34, 48, 32, 0.07);
+}
+
+.home-feature-icon {
+  width: 27px;
+  height: 27px;
+  margin-bottom: 12px;
+  color: var(--home-orange);
+  stroke-width: 2;
+}
+
+.home-feature-card h3 {
+  margin: 0;
+  color: var(--home-green);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.home-feature-card p {
+  margin: 8px 0 0;
+  color: #59685d;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* ========================================
+   Day-wise Curriculum
+======================================== */
+
+.home-curriculum {
+  background: var(--home-cream);
+}
+
+.home-curriculum .home-section-heading {
+  margin-bottom: 40px;
+}
+
+.home-day-list {
+  display: flex;
+  max-width: 750px;
+  flex-direction: column;
+  gap: 13px;
+  margin: 0 auto;
+}
+
+.home-day-card {
+  display: flex;
+  min-height: 75px;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 17px;
+  border: 1px solid #e3ddcd;
+  border-radius: 11px;
+  background: #fffefa;
+  box-shadow: 0 2px 4px rgba(34, 48, 32, 0.025);
+  transition: transform 0.2s ease;
+}
+
+.home-day-card:hover {
+  transform: translateX(3px);
+}
+
+.home-day-number {
+  display: flex;
+  min-width: 64px;
+  min-height: 35px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: var(--home-green);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home-day-orange {
+  background: var(--home-orange);
+}
+
+.home-day-card h3 {
+  margin: 0;
+  color: var(--home-green);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.home-day-card p {
+  margin: 3px 0 0;
+  color: #667267;
+  font-size: 12px;
+}
+
+.home-curriculum-link {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.home-curriculum-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--home-green);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-curriculum-link a:hover {
+  color: var(--home-orange);
+}
+
+/* ========================================
+   Testimonials
+======================================== */
+
+.home-testimonials {
+  background: var(--home-ivory);
+}
+
+.home-testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.home-testimonial-card {
+  display: flex;
+  min-height: 170px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 26px;
+  border: 1px solid #ece8dd;
+  border-radius: 12px;
+  background: var(--home-card);
+  box-shadow: 0 2px 5px rgba(34, 48, 32, 0.035);
+}
+
+.home-testimonial-quote {
+  margin: 0;
+  color: #5d6c60;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.home-testimonial-author {
+  margin-top: 22px;
+}
+
+.home-testimonial-author h3 {
+  margin: 0;
+  color: var(--home-green);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.home-testimonial-author span {
+  display: block;
+  margin-top: 4px;
+  color: var(--home-orange);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ========================================
+   Registration CTA
+======================================== */
+
+.home-cta-section {
+  padding: 15px 0 65px;
+  background: var(--home-ivory);
+}
+
+.home-cta {
+  display: flex;
+  min-height: 285px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 25px;
+  border-radius: 13px;
+  background: var(--home-green);
+  color: white;
+  text-align: center;
+}
+
+.home-cta-icon {
+  width: 27px;
+  height: 27px;
+  margin-bottom: 13px;
+  color: var(--home-gold);
+}
+
+.home-cta h2 {
+  margin: 0;
+  color: white;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 31px;
+  font-weight: 700;
+}
+
+.home-cta > p {
+  max-width: 520px;
+  margin: 12px auto 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.home-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.home-cta-register {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 7px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.home-cta-register:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.home-cta-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 125px;
+  padding: 11px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.home-cta-contact:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ========================================
+   Tablet
+======================================== */
+
+@media (max-width: 900px) {
+  .home-container {
+    width: min(100% - 36px, 1310px);
+  }
+
+  .home-hero {
+    min-height: 510px;
+  }
+
+  .home-feature-grid,
+  .home-testimonial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-feature-card:last-child,
+  .home-testimonial-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 600px) {
+  .home-container {
+    width: calc(100% - 36px);
+  }
+
+  .home-section {
+    padding: 55px 0;
+  }
+
+  .home-hero {
+    min-height: 510px;
+  }
+
+  .home-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(3, 49, 27, 0.87),
+      rgba(3, 49, 27, 0.58)
+    );
+  }
+
+  .home-hero-content {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .home-hero h1 {
+    margin-top: 20px;
+    font-size: 43px;
+    letter-spacing: -0.8px;
+  }
+
+  .home-hero-inner > p {
+    font-size: 15px;
+  }
+
+  .home-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .home-button {
+    min-width: 175px;
+  }
+
+  .home-details {
+    padding: 25px 0;
+  }
+
+  .home-details-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 12px;
+  }
+
+  .home-detail-item h3 {
+    font-size: 13px;
+  }
+
+  .home-detail-item p {
+    font-size: 12px;
+  }
+
+  .home-section-heading {
+    margin-bottom: 30px;
+  }
+
+  .home-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .home-section-heading > p {
+    font-size: 14px;
+  }
+
+  .home-gallery {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .home-feature-grid,
+  .home-testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-feature-card:last-child,
+  .home-testimonial-card:last-child {
+    grid-column: auto;
+  }
+
+  .home-feature-card {
+    min-height: auto;
+  }
+
+  .home-day-card {
+    gap: 11px;
+    padding: 13px 11px;
+  }
+
+  .home-day-number {
+    min-width: 59px;
+    font-size: 12px;
+  }
+
+  .home-day-card h3 {
+    font-size: 13px;
+  }
+
+  .home-day-card p {
+    font-size: 11px;
+  }
+
+  .home-testimonial-card {
+    min-height: 145px;
+  }
+
+  .home-cta-section {
+    padding: 10px 0 40px;
+  }
+
+  .home-cta {
+    min-height: 270px;
+    padding: 35px 18px;
+  }
+
+  .home-cta h2 {
+    font-size: 27px;
+  }
+
+  .home-cta > p {
+    font-size: 13px;
+  }
+}

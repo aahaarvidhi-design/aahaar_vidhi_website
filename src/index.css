@@ -1,0 +1,122 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+/* Theme variables */
+:root {
+  --background: 42 38% 96%;
+  --foreground: 110 25% 12%;
+
+  --card: 42 38% 98%;
+  --card-foreground: 110 25% 12%;
+
+  --popover: 42 38% 98%;
+  --popover-foreground: 110 25% 12%;
+
+  --primary: 130 45% 18%;
+  --primary-foreground: 42 50% 97%;
+
+  --secondary: 38 55% 90%;
+  --secondary-foreground: 130 45% 18%;
+
+  --muted: 38 30% 92%;
+  --muted-foreground: 110 12% 35%;
+
+  --accent: 22 75% 45%;
+  --accent-foreground: 42 50% 97%;
+
+  --gold: 40 70% 52%;
+  --border: 38 25% 85%;
+  --input: 38 25% 85%;
+  --ring: 130 45% 18%;
+
+  --radius: .75rem;
+
+  --gradient-hero: linear-gradient(
+    135deg,
+    hsl(130 45% 14% / .85),
+    hsl(22 60% 25% / .7)
+  );
+
+  --gradient-warm: linear-gradient(
+    180deg,
+    hsl(42 50% 97%),
+    hsl(38 55% 90%)
+  );
+
+  --shadow-soft: 0 10px 30px -12px hsl(130 45% 18% / .25);
+  --shadow-elegant: 0 20px 50px -20px hsl(22 75% 35% / .35);
+}
+
+/* Tailwind theme mapping */
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-gold: hsl(var(--gold));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Cormorant Garamond", serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}

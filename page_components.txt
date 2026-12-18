@@ -1,0 +1,901 @@
+          "aria-roledescription": "carousel",
+          ...o,
+          children: i,
+        }),
+      })
+    );
+  },
+);
+Jw.displayName = "Carousel";
+const Qw = b.forwardRef(({ className: t, ...e }, n) => {
+  const { carouselRef: r, orientation: s } = Bc();
+  return w.jsx("div", {
+    ref: r,
+    className: "overflow-hidden",
+    children: w.jsx("div", {
+      ref: n,
+      className: ve("flex", s === "horizontal" ? "-ml-4" : "-mt-4 flex-col", t),
+      ...e,
+    }),
+  });
+});
+Qw.displayName = "CarouselContent";
+const bl = b.forwardRef(({ className: t, ...e }, n) => {
+  const { orientation: r } = Bc();
+  return w.jsx("div", {
+    ref: n,
+    role: "group",
+    "aria-roledescription": "slide",
+    className: ve(
+      "min-w-0 shrink-0 grow-0 basis-full",
+      r === "horizontal" ? "pl-4" : "pt-4",
+      t,
+    ),
+    ...e,
+  });
+});
+bl.displayName = "CarouselItem";
+const Zw = b.forwardRef(
+  ({ className: t, variant: e = "outline", size: n = "icon", ...r }, s) => {
+    const { orientation: i, scrollPrev: o, canScrollPrev: a } = Bc();
+    return w.jsxs(bs, {
+      ref: s,
+      variant: e,
+      size: n,
+      className: ve(
+        "absolute h-8 w-8 rounded-full",
+        i === "horizontal"
+          ? "-left-12 top-1/2 -translate-y-1/2"
+          : "-top-12 left-1/2 -translate-x-1/2 rotate-90",
+        t,
+      ),
+      disabled: !a,
+      onClick: o,
+      ...r,
+      children: [
+        w.jsx(SE, { className: "h-4 w-4" }),
+        w.jsx("span", { className: "sr-only", children: "Previous slide" }),
+      ],
+    });
+  },
+);
+Zw.displayName = "CarouselPrevious";
+const Yw = b.forwardRef(
+  ({ className: t, variant: e = "outline", size: n = "icon", ...r }, s) => {
+    const { orientation: i, scrollNext: o, canScrollNext: a } = Bc();
+    return w.jsxs(bs, {
+      ref: s,
+      variant: e,
+      size: n,
+      className: ve(
+        "absolute h-8 w-8 rounded-full",
+        i === "horizontal"
+          ? "-right-12 top-1/2 -translate-y-1/2"
+          : "-bottom-12 left-1/2 -translate-x-1/2 rotate-90",
+        t,
+      ),
+      disabled: !a,
+      onClick: o,
+      ...r,
+      children: [
+        w.jsx(EE, { className: "h-4 w-4" }),
+        w.jsx("span", { className: "sr-only", children: "Next slide" }),
+      ],
+    });
+  },
+);
+Yw.displayName = "CarouselNext";
+const Bm = "/assets/hero-spices-Dz1xZumn.jpg",
+  GR = [],
+  JR = [
+    {
+      day: "Day 1",
+      title: "Introduction to Ayurvedic Food Thinking",
+      desc: "Understanding food beyond taste",
+    },
+    {
+      day: "Day 2",
+      title: "Understanding the Individual (Prakriti)",
+      desc: "Why people respond differently to food",
+    },
+    {
+      day: "Day 3",
+      title: "Taste & Food Basics (Rasa)",
+      desc: "How taste influences the body",
+    },
+    {
+      day: "Day 4",
+      title: "Cooking Awareness & Food Behavior",
+      desc: "What happens when food is cooked",
+    },
+    {
+      day: "Day 5",
+      title: "Time, Seasonal Influence & Eating Awareness",
+      desc: "Structuring food in daily life",
+    },
+  ],
+  QR = () =>
+    w.jsxs(As, {
+      children: [
+        w.jsxs("section", {
+          className: "relative overflow-hidden pt-24 pb-24 md:pt-32 md:pb-36",
+          children: [
+            w.jsx("div", {
+              className: "absolute inset-0 bg-cover bg-center",
+              style: { backgroundImage: `url(${Bm})` },
+              "aria-hidden": !0,
+            }),
+            w.jsx("div", {
+              className: "absolute inset-0",
+              style: { background: "var(--gradient-hero)" },
+              "aria-hidden": !0,
+            }),
+            w.jsx("div", {
+              className:
+                "container relative mx-auto px-4 pt-0 pb-24 md:pt-0 md:pb-36 text-primary-foreground",
+              children: w.jsxs("div", {
+                className: "max-w-3xl",
+                children: [
+                  w.jsxs("span", {
+                    className:
+                      "inline-flex items-center gap-2 rounded-full bg-gold/20 px-4 py-1.5 text-sm font-medium text-gold",
+                    children: [
+                      w.jsx(nw, { className: "h-4 w-4" }),
+                      " Foundation Level (Level 1)",
+                    ],
+                  }),
+                  w.jsxs("h1", {
+                    className:
+                      "mt-6 font-serif text-4xl font-bold leading-tight md:text-6xl",
+                    children: [
+                      "Aahaar Vidhi ",
+                      w.jsx("br", {}),
+                      w.jsx("span", {
+                        className: "text-gold",
+                        children: "Culinary Workshop",
+                      }),
+                    ],
+                  }),
+                  w.jsx("p", {
+                    className:
+                      "mt-4 text-lg text-primary-foreground/90 md:text-xl",
+                    children:
+                      "Understanding Ayurvedic Cooking — a 5-day hands-on journey through Agni, Prakriti, Rasa and Kala.",
+                  }),
+                  w.jsxs("div", {
+                    className: "mt-8 flex flex-wrap gap-3",
+                    children: [
+                      w.jsx(Jo, {}),
+                      w.jsx(bs, {
+                        asChild: !0,
+                        size: "lg",
+                        variant: "outline",
+                        className:
+                          "border-primary-foreground/40 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary",
+                        children: w.jsx(Gn, {
+                          to: "/workshop",
+                          children: "Explore Workshop",
+                        }),
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+            }),
+          ],
+        }),
+        w.jsx("section", {
+          className: "container mx-auto -mt-12 px-4",
+          children: w.jsx("div", {
+            className:
+              "grid gap-4 rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-soft)] md:grid-cols-4",
+            children: GR.map((t) =>
+              w.jsxs(
+                "div",
+                {
+                  className: "flex items-start gap-3",
+                  children: [
+                    w.jsx("div", {
+                      className: "rounded-lg bg-secondary p-3 text-primary",
+                      children: w.jsx(t.icon, { className: "h-5 w-5" }),
+                    }),
+                    w.jsxs("div", {
+                      children: [
+                        w.jsx("p", {
+                          className: "font-semibold text-primary",
+                          children: t.title,
+                        }),
+                        w.jsx("p", {
+                          className: "text-sm text-muted-foreground",
+                          children: t.desc,
+                        }),
+                      ],
+                    }),
+                  ],
+                },
+                t.title,
+              ),
+            ),
+          }),
+        }),
+        w.jsxs("section", {
+          className: "container mx-auto px-4 py-24",
+          children: [
+            w.jsx("h2", {
+              className:
+                "text-center font-serif text-3xl font-bold text-primary md:text-4xl mb-10",
+              children: "A Glimpse of the Workshop",
+            }),
+            w.jsx("div", {
+              className: "mx-auto max-w-4xl px-12",
+              children: w.jsxs(Jw, {
+                className: "w-full",
+                children: [
+                  w.jsxs(Qw, {
+                    children: [
+                      w.jsx(bl, {
+                        children: w.jsx("div", {
+                          className: "p-1",
+                          children: w.jsx("img", {
+                            src: "/venue_exterior.png",
+                            alt: "Venue Exterior",
+                            className:
+                              "rounded-2xl object-cover h-[400px] w-full shadow-[var(--shadow-soft)]",
+                          }),
+                        }),
+                      }),
+                      w.jsx(bl, {
+                        children: w.jsx("div", {
+                          className: "p-1",
+                          children: w.jsx("img", {
+                            src: "/venue_interior.png",
+                            alt: "Venue Interior",
+                            className:
+                              "rounded-2xl object-cover h-[400px] w-full shadow-[var(--shadow-soft)]",
+                          }),
+                        }),
+                      }),
+                      w.jsx(bl, {
+                        children: w.jsx("div", {
+                          className: "p-1",
+                          children: w.jsx("img", {
+                            src: Bm,
+                            alt: "Spices",
+                            className:
+                              "rounded-2xl object-cover h-[400px] w-full shadow-[var(--shadow-soft)]",
+                          }),
+                        }),
+                      }),
+                    ],
+                  }),
+                  w.jsx(Zw, {}),
+                  w.jsx(Yw, {}),
+                ],
+              }),
+            }),
+          ],
+        }),
+        w.jsxs("section", {
+          className: "container mx-auto px-4 py-20",
+          children: [
+            w.jsxs("div", {
+              className: "mx-auto max-w-3xl text-center",
+              children: [
+                w.jsx("h2", {
+                  className:
+                    "font-serif text-3xl font-bold text-primary md:text-4xl",
+                  children: "Program Overview",
+                }),
+                w.jsx("p", {
+                  className: "mt-4 text-lg text-muted-foreground",
+                  children:
+                    "A 5-day hands-on workshop on Ayurvedic cooking covering Digestion (Agni), Constitution (Prakriti), Taste (Rasa), and Timing (Kala). No prior Ayurveda knowledge required.",
+                }),
+              ],
+            }),
+            w.jsx("div", {
+              className: "mt-12 grid gap-6 md:grid-cols-3",
+              children: [
+                {
+                  icon: CE,
+                  title: "Hands-on Practice",
+                  desc: "Concept + demonstration in the morning, practical cooking in the afternoon.",
+                },
+                {
+                  icon: tw,
+                  title: "Rooted in Tradition",
+                  desc: "Learn the timeless principles of Ayurveda applied to everyday cooking.",
+                },
+                {
+                  icon: Y0,
+                  title: "Recognized Certificate",
+                  desc: "Earn the title 'Aahaar Vidhi – Prakriti-Aware Chef (Level 1)'.",
+                },
+              ].map((t) =>
+                w.jsxs(
+                  vn,
+                  {
+                    className:
+                      "border-border/70 bg-card p-6 transition-shadow hover:shadow-[var(--shadow-soft)]",
+                    children: [
+                      w.jsx(t.icon, { className: "h-8 w-8 text-accent" }),
+                      w.jsx("h3", {
+                        className:
+                          "mt-4 font-serif text-xl font-semibold text-primary",
+                        children: t.title,
+                      }),
+                      w.jsx("p", {
+                        className: "mt-2 text-sm text-muted-foreground",
+                        children: t.desc,
+                      }),
+                    ],
+                  },
+                  t.title,
+                ),
+              ),
+            }),
+          ],
+        }),
+        w.jsx("section", {
+          className: "bg-secondary/40 py-20",
+          children: w.jsxs("div", {
+            className: "container mx-auto px-4",
+            children: [
+              w.jsx("h2", {
+                className:
+                  "text-center font-serif text-3xl font-bold text-primary md:text-4xl",
+                children: "Day-Wise Themes",
+              }),
+              w.jsx("div", {
+                className: "mx-auto mt-12 max-w-4xl space-y-4",
+                children: JR.map((t, e) =>
+                  w.jsxs(
+                    "div",
+                    {
+                      className:
+                        "flex flex-col gap-4 rounded-xl border border-border bg-card p-5 shadow-sm md:flex-row md:items-center",
+                      children: [
+                        w.jsx("div", {
+                          className: `shrink-0 rounded-lg px-4 py-2 text-center font-semibold text-primary-foreground ${e < 3 ? "bg-primary" : "bg-accent"}`,
+                          children: t.day,
+                        }),
+                        w.jsxs("div", {
+                          children: [
+                            w.jsx("h3", {
+                              className:
+                                "font-serif text-lg font-semibold text-primary",
+                              children: t.title,
+                            }),
+                            w.jsx("p", {
+                              className: "text-sm text-muted-foreground",
+                              children: t.desc,
+                            }),
+                          ],
+                        }),
+                      ],
+                    },
+                    t.day,
+                  ),
+                ),
+              }),
+            ],
+          }),
+        }),
+        w.jsxs("section", {
+          className: "container mx-auto px-4 py-20",
+          children: [
+            w.jsx("h2", {
+              className:
+                "text-center font-serif text-3xl font-bold text-primary md:text-4xl mb-12",
+              children: "What Our Participants Say",
+            }),
+            w.jsx("div", {
+              className: "grid gap-8 md:grid-cols-2 lg:grid-cols-3",
+              children: [
+                {
+                  name: "Anita Rao",
+                  role: "Home Chef",
+                  quote:
+                    "The workshop completely changed my perspective on spices. I now understand the 'why' behind every ingredient.",
+                },
+                {
+                  name: "Chef Vikram",
+                  role: "Culinary Educator",
+                  quote:
+                    "Aahaar Vidhi bridges the gap between traditional wisdom and modern culinary practices beautifully.",
+                },
+                {
+                  name: "Meera Nair",
+                  role: "Wellness Enthusiast",
+                  quote:
+                    "A truly immersive experience. The venue was serene and the learning was life-changing.",
+                },
+              ].map((t) =>
+                w.jsxs(
+                  vn,
+                  {
+                    className:
+                      "p-8 bg-card border-border/50 shadow-sm italic text-muted-foreground",
+                    children: [
+                      w.jsxs("p", { children: ['"', t.quote, '"'] }),
+                      w.jsxs("div", {
+                        className: "mt-6 not-italic font-semibold text-primary",
+                        children: [
+                          w.jsx("p", { children: t.name }),
+                          w.jsx("p", {
+                            className: "text-xs text-accent",
+                            children: t.role,
+                          }),
+                        ],
+                      }),
+                    ],
+                  },
+                  t.name,
+                ),
+              ),
+            }),
+          ],
+        }),
+        w.jsx("section", {
+          className: "container mx-auto px-4 py-20",
+          children: w.jsxs("div", {
+            className:
+              "overflow-hidden rounded-2xl bg-primary p-10 text-center text-primary-foreground shadow-[var(--shadow-elegant)] md:p-16",
+            children: [
+              w.jsx(kf, { className: "mx-auto h-8 w-8 text-gold" }),
+              w.jsx("h2", {
+                className: "mt-4 font-serif text-3xl font-bold md:text-4xl",
+                children: "Reserve Your Seat",
+              }),
+              w.jsxs("p", {
+                className: "mx-auto mt-3 max-w-xl text-primary-foreground/80",
+                children: [
+                  "Workshop venue: ",
+                  w.jsx("strong", { children: "Anahad" }),
+                  ", Vikarabad — 50km from Hyderabad. Limited to 25 participants.",
+                ],
+              }),
+              w.jsxs("div", {
+                className: "mt-6 flex flex-wrap justify-center gap-3",
+                children: [
+                  w.jsx(Jo, {}),
+                  w.jsx(bs, {
+                    asChild: !0,
+                    size: "lg",
+                    variant: "outline",
+                    className:
+                      "border-primary-foreground/40 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary",
+                    children: w.jsx(Gn, {
+                      to: "/contact",
+                      children: "Get in Touch",
+                    }),
+                  }),
+                ],
+              }),
+            ],
+          }),
+        }),
+      ],
+    }),
+  ZR = () => {
+    const t = Rs();
+    return (
+      b.useEffect(() => {
+        console.error(
+          "404 Error: User attempted to access non-existent route:",
+          t.pathname,
+        );
+      }, [t.pathname]),
+      w.jsx("div", {
+        className: "flex min-h-screen items-center justify-center bg-muted",
+        children: w.jsxs("div", {
+          className: "text-center",
+          children: [
+            w.jsx("h1", {
+              className: "mb-4 text-4xl font-bold",
+              children: "404",
+            }),
+            w.jsx("p", {
+              className: "mb-4 text-xl text-muted-foreground",
+              children: "Oops! Page not found",
+            }),
+            w.jsx("a", {
+              href: "/",
+              className: "text-primary underline hover:text-primary/90",
+              children: "Return to Home",
+            }),
+          ],
+        }),
+      })
+    );
+  },
+  YR = [
+    "Professional Chefs & Cooks",
+    "Culinary Educators",
+    "Food Entrepreneurs",
+    "Wellness Cuisine Enthusiasts",
+    "Serious Home Chefs",
+  ],
+  XR = () =>
+    w.jsxs(As, {
+      children: [
+        w.jsx("section", {
+          className:
+            "bg-gradient-to-b from-secondary/50 to-background pt-24 pb-16 md:pt-32 md:pb-24",
+          children: w.jsxs("div", {
+            className: "container mx-auto px-4 text-center",
+            children: [
+              w.jsx("p", {
+                className: "font-medium text-accent",
+                children: "Foundation Level (Level 1)",
+              }),
+              w.jsx("h1", {
+                className:
+                  "mt-2 font-serif text-4xl font-bold text-primary md:text-5xl",
+                children: "The Workshop",
+              }),
+              w.jsx("p", {
+                className: "mx-auto mt-4 max-w-2xl text-muted-foreground",
+                children:
+                  "A 5-day hands-on immersion in Ayurvedic cooking — Agni, Prakriti, Rasa & Kala.",
+              }),
+            ],
+          }),
+        }),
+        w.jsx("section", {
+          className: "container mx-auto px-4 py-16",
+          children: w.jsx("div", {
+            className: "grid gap-6 md:grid-cols-2 lg:grid-cols-4",
+            children: [
+              { icon: km, title: "Duration", desc: "5 Days (Offline)" },
+              { icon: km, title: "Dates", desc: "14 – 18 July 2026" },
+              { icon: RE, title: "Sessions", desc: "10AM–1PM & 2PM–4PM" },
+              { icon: LE, title: "Batch Size", desc: "20 – 25 Participants" },
+            ].map((t) =>
+              w.jsxs(
+                vn,
+                {
+                  className: "p-6",
+                  children: [
+                    w.jsx(t.icon, { className: "h-7 w-7 text-accent" }),
+                    w.jsx("h3", {
+                      className: "mt-3 font-semibold text-primary",
+                      children: t.title,
+                    }),
+                    w.jsx("p", {
+                      className: "text-sm text-muted-foreground",
+                      children: t.desc,
+                    }),
+                  ],
+                },
+                t.title,
+              ),
+            ),
+          }),
+        }),
+        w.jsx("section", {
+          className: "bg-secondary/40 py-16",
+          children: w.jsxs("div", {
+            className: "container mx-auto grid gap-10 px-4 md:grid-cols-2",
+            children: [
+              w.jsxs("div", {
+                children: [
+                  w.jsx("h2", {
+                    className: "font-serif text-3xl font-bold text-primary",
+                    children: "Who Can Attend",
+                  }),
+                  w.jsx("p", {
+                    className: "mt-3 text-muted-foreground",
+                    children: "No prior Ayurveda knowledge required.",
+                  }),
+                  w.jsx("ul", {
+                    className: "mt-6 space-y-3",
+                    children: YR.map((t) =>
+                      w.jsxs(
+                        "li",
+                        {
+                          className: "flex items-center gap-3 text-foreground",
+                          children: [
+                            w.jsx(X0, { className: "h-5 w-5 text-accent" }),
+                            t,
+                          ],
+                        },
+                        t,
+                      ),
+                    ),
+                  }),
+                ],
+              }),
+              w.jsxs("div", {
+                children: [
+                  w.jsx("h2", {
+                    className: "font-serif text-3xl font-bold text-primary",
+                    children: "Certification",
+                  }),
+                  w.jsxs(vn, {
+                    className: "mt-4 p-6",
+                    children: [
+                      w.jsx(Y0, { className: "h-10 w-10 text-gold" }),
+                      w.jsx("p", {
+                        className: "mt-3 text-sm text-muted-foreground",
+                        children: "Title Awarded",
+                      }),
+                      w.jsx("p", {
+                        className:
+                          "mt-1 font-serif text-xl font-semibold text-primary",
+                        children:
+                          "“Aahaar Vidhi – Prakriti-Aware Chef (Level 1)”",
+                      }),
+                      w.jsxs("ul", {
+                        className:
+                          "mt-4 space-y-2 text-sm text-muted-foreground",
+                        children: [
+                          w.jsx("li", {
+                            children:
+                              "• Apply basic Ayurvedic concepts in cooking at home",
+                          }),
+                          w.jsx("li", {
+                            children: "• Assist in Prakriti-aware kitchens",
+                          }),
+                          w.jsx("li", {
+                            children: "• Eligible for Advanced Level (Level 2)",
+                          }),
+                        ],
+                      }),
+                    ],
+                  }),
+                ],
+              }),
+            ],
+          }),
+        }),
+      ],
+    }),
+  eA = [
+    {
+      name: "Dr. Sandeep Shah",
+      role: "Workshop Lead",
+      bio: "Guiding participants with conceptual clarity and decades of practical insight into Ayurvedic food principles.",
+      image: "sandeep.jpeg",
+    },
+    {
+      name: "Dr. Nidhi Gupta",
+      role: "Workshop Lead",
+      bio: "Bridges traditional Ayurveda with everyday culinary practice, helping students apply Prakriti-aware cooking with confidence.",
+      image: "nidhi.jpeg",
+    },
+  ],
+  tA = () =>
+    w.jsxs(As, {
+      children: [
+        w.jsx("section", {
+          className:
+            "bg-gradient-to-b from-secondary/50 to-background pt-24 pb-16 md:pt-32 md:pb-24",
+          children: w.jsxs("div", {
+            className: "container mx-auto px-4 text-center",
+            children: [
+              w.jsx("p", {
+                className: "font-medium text-accent",
+                children: "Program Led By",
+              }),
+              w.jsx("h1", {
+                className:
+                  "mt-2 font-serif text-4xl font-bold text-primary md:text-5xl",
+                children: "Our Members",
+              }),
+              w.jsx("p", {
+                className: "mx-auto mt-4 max-w-2xl text-muted-foreground",
+                children:
+                  "Guiding you with conceptual clarity and practical insights — rooted in tradition, refined for modern kitchens.",
+              }),
+            ],
+          }),
+        }),
+        w.jsx("section", {
+          className: "container mx-auto px-4 py-16",
+          children: w.jsx("div", {
+            className: "mx-auto grid max-w-4xl gap-8 md:grid-cols-2",
+            children: eA.map((t) =>
+              w.jsxs(
+                vn,
+                {
+                  className: "p-8 text-center",
+                  children: [
+                    w.jsx("div", {
+                      className:
+                        "mx-auto overflow-hidden h-32 w-32 rounded-full shadow-[var(--shadow-soft)]",
+                      children: w.jsx("img", {
+                        src: `/${t.image}`,
+                        alt: t.name,
+                        className: "w-full h-full object-cover",
+                      }),
+                    }),
+                    w.jsx("h2", {
+                      className:
+                        "mt-5 font-serif text-2xl font-semibold text-primary",
+                      children: t.name,
+                    }),
+                    w.jsx("p", {
+                      className: "text-sm font-medium text-accent",
+                      children: t.role,
+                    }),
+                    w.jsx("p", {
+                      className: "mt-3 text-sm text-muted-foreground",
+                      children: t.bio,
+                    }),
+                  ],
+                },
+                t.name,
+              ),
+            ),
+          }),
+        }),
+      ],
+    }),
+  nA = () =>
+    w.jsxs(As, {
+      children: [
+        w.jsx("section", {
+          className:
+            "bg-gradient-to-b from-secondary/50 to-background pt-24 pb-16 md:pt-32 md:pb-24",
+          children: w.jsxs("div", {
+            className: "container mx-auto px-4 text-center",
+            children: [
+              w.jsxs("p", {
+                className:
+                  "flex items-center justify-center gap-2 font-medium text-accent",
+                children: [
+                  w.jsx(kf, { className: "h-4 w-4" }),
+                  " Workshop Venue",
+                ],
+              }),
+              w.jsx("h1", {
+                className:
+                  "mt-2 font-serif text-4xl font-bold text-primary md:text-5xl",
+                children: "Anahad",
+              }),
+              w.jsx("p", {
+                className: "mx-auto mt-4 max-w-2xl text-muted-foreground",
+                children:
+                  "Vikarabad — 50 km from Hyderabad. A serene retreat designed for immersive learning, surrounded by nature.",
+              }),
+            ],
+          }),
+        }),
+        w.jsx("section", {
+          className: "container mx-auto px-4 py-8",
+          children: w.jsxs("div", {
+            className: "grid gap-4 md:grid-cols-2",
+            children: [
+              w.jsx("img", {
+                src: "/venue_exterior.png",
+                alt: "Venue Exterior",
+                className: "w-full h-80 object-cover rounded-xl shadow-md",
+              }),
+              w.jsx("img", {
+                src: "/venue_interior.png",
+                alt: "Venue Interior",
+                className: "w-full h-80 object-cover rounded-xl shadow-md",
+              }),
+            ],
+          }),
+        }),
+        w.jsxs("section", {
+          className: "container mx-auto px-4 py-16",
+          children: [
+            w.jsx("div", {
+              className: "grid gap-6 md:grid-cols-3",
+              children: [
+                {
+                  icon: IE,
+                  title: "Natural Surroundings",
+                  desc: "A peaceful, green setting that supports focused learning and reflection.",
+                },
+                {
+                  icon: nw,
+                  title: "Purpose-built Space",
+                  desc: "Demonstration and hands-on cooking facilities for a small batch.",
+                },
+                {
+                  icon: TE,
+                  title: "Easy to Reach",
+                  desc: "About 50 km from Hyderabad, accessible by car within ~1.5 hours.",
+                },
+              ].map((t) =>
+                w.jsxs(
+                  vn,
+                  {
+                    className: "p-6",
+                    children: [
+                      w.jsx(t.icon, { className: "h-7 w-7 text-accent" }),
+                      w.jsx("h3", {
+                        className:
+                          "mt-3 font-serif text-lg font-semibold text-primary",
+                        children: t.title,
+                      }),
+                      w.jsx("p", {
+                        className: "mt-2 text-sm text-muted-foreground",
+                        children: t.desc,
+                      }),
+                    ],
+                  },
+                  t.title,
+                ),
+              ),
+            }),
+            w.jsx("div", {
+              className:
+                "mt-12 overflow-hidden rounded-2xl border border-border shadow-[var(--shadow-soft)]",
+              children: w.jsx("iframe", {
+                title: "Anahad Vikarabad Map",
+                src: "https://www.google.com/maps?q=Vikarabad,+Telangana&output=embed",
+                width: "100%",
+                height: "400",
+                loading: "lazy",
+                className: "block",
+              }),
+            }),
+            w.jsx("div", {
+              className: "mt-10 text-center",
+              children: w.jsx(Jo, {}),
+            }),
+          ],
+        }),
+      ],
+    }),
+  rA = () =>
+    w.jsxs(As, {
+      children: [
+        w.jsx("section", {
+          className:
+            "bg-gradient-to-b from-secondary/50 to-background pt-24 pb-16 md:pt-32 md:pb-24",
+          children: w.jsxs("div", {
+            className: "container mx-auto px-4 text-center",
+            children: [
+              w.jsx("h1", {
+                className:
+                  "font-serif text-4xl font-bold text-primary md:text-5xl",
+                children: "Reserve Your Seat",
+              }),
+              w.jsx("p", {
+                className: "mx-auto mt-4 max-w-2xl text-muted-foreground",
+                children:
+                  "Limited to 20–25 participants. Fill out the registration form to book your spot for the Foundation Level workshop.",
+              }),
+            ],
+          }),
+        }),
+        w.jsx("section", {
+          className: "container mx-auto px-4 py-12",
+          children: w.jsxs(vn, {
+            className: "mx-auto max-w-3xl p-8 md:p-12",
+            children: [
+              w.jsx("h2", {
+                className: "font-serif text-2xl font-semibold text-primary",
+                children: "What you’ll get",
+              }),
+              w.jsx("ul", {
+                className: "mt-5 space-y-3",
+                children: [
+                  "5 days of hands-on Ayurvedic culinary training",
+                  "Daily concept + practical demonstration sessions",
+                  "Certificate: Aahaar Vidhi – Prakriti-Aware Chef (Level 1)",
+                  "Eligibility for the Advanced Level (Level 2)",
+                  "Small batch — personalised attention",
+                ].map((t) =>
+                  w.jsxs(
+                    "li",
+                    {
+                      className: "flex items-start gap-3 text-foreground",
+                      children: [
+                        w.jsx(X0, {
+                          className: "mt-0.5 h-5 w-5 shrink-0 text-accent",
+                        }),
+                        t,
+                      ],
+                    },
+                    t,
+                  ),
+                ),
+              }),
+              w.jsxs("div", {

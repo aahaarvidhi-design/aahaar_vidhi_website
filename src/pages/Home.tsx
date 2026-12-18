@@ -84,7 +84,7 @@ export default function Home() {
   return (
     <div className="home-page">
 
-      {/* Hero */}
+      {/* Hero */}    
       <section className="home-hero">
         <img
           src="/assets/hero-spices-Dz1xZumn.jpg"
@@ -126,10 +126,20 @@ export default function Home() {
               >
                 Explore Workshop
               </Link>
+
+              <a
+                href="https://script.google.com/macros/s/AKfycbynWwlLkwhQQC50UBcyuoe-hFd6wMwtaK9cW4pWHAQGCXGN1VhRO6HaoOlEhNL7mCBw/exec"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="home-button home-button-outline"
+              >
+                Verify Certificate <ExternalLink size={16} />
+              </a>
             </div>
           </div>
         </div>
       </section>
+
 
       {/* Workshop details */}
       <section className="home-details">
